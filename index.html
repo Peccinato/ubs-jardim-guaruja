@@ -33,9 +33,9 @@ a{color:var(--deep)}sup{line-height:0}sup a{text-decoration:none;font-weight:700
 </style>
 <header class="hero"><div class="in">
 <h1>Cinco equipes de saúde, só dois dentistas</h1>
-<p>Na UBS Jardim Guarujá, em M'Boi Mirim, Zona Sul de São Paulo, três das cinco equipes de Saúde da Família não têm equipe de Saúde Bucal <sup><a href="#r1">1</a></sup>.</p>
-<div class="eq" id="eq" role="img" aria-label="Cinco equipes: duas com dentista e três sem"></div>
-<p class="by">Atualizado em 29/12/2026 por Luis Gustavo Pecinato, usuário da unidade. O CNES não diz qual equipe tem dentista; a ordem é só ilustrativa.</p>
+<p>Na UBS Jardim Guarujá, em M'Boi Mirim, Zona Sul de São Paulo, três das cinco equipes de Saúde da Família não têm equipe de Saúde Bucal própria <sup><a href="#r1">1</a></sup>.</p>
+<div class="eq" id="eq" role="img" aria-label="Cinco equipes: duas com equipe de Saúde Bucal e três sem equipe de Saúde Bucal própria"></div>
+<p class="by">Atualizado em 31/12/2026 por Luis Gustavo Pecinato, usuário da unidade. O CNES não diz quais equipes têm Saúde Bucal; a ordem é só ilustrativa.</p>
 </div></header>
 
 <style>
@@ -99,7 +99,7 @@ a{color:var(--deep)}sup{line-height:0}sup a{text-decoration:none;font-weight:700
 <li class="x"><time>29/12</time><span>O recurso também fica sem resposta. O pedido sobe à Controladoria Geral do Município, com prazo até <b>16/01/2027</b> <sup><a href="#r2">2</a></sup>.</span></li>
 <li><time>06/01/2027</time><span>Reunião distrital regional de saúde da Zona Sul, às 14h (local a confirmar).</span></li>
 </ol>
-<p>Depois de reclamar, eu fui atendido. Isso resolveu o meu caso, não o dos outros moradores que dependem da unidade.</p>
+<p>Reclamei em 18/11 e, em 28/11, dez dias depois, a gerência da UBS me chamou e eu fui atendido. Isso resolveu o meu caso, não o dos outros moradores que dependem da unidade.</p>
 </div></section>
 
 <style>
@@ -129,6 +129,7 @@ body{font-size:13.5px;line-height:1.45}.in{padding:0 44px;max-width:none}section
 .facts,.do ol{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.facts h3,.do h3{font-size:17px}
 .gab{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 22px}.gab p{font-size:13px}.gab div{padding:9px 0 12px}h3{font-size:16px}
 .pages,.pages+p{display:none}.tl li{padding-bottom:9px}.nb{break-before:page}.ref{font-size:12px}.ref li{margin-bottom:6px}
+.tl+p{max-width:none}.ref li{margin-bottom:4px!important}
 .tl li,.gab div,.say,.facts,.two,.do{break-inside:avoid}h2{break-after:avoid}
 }
 </style>
@@ -152,7 +153,7 @@ body{font-size:13.5px;line-height:1.45}.in{padding:0 44px;max-width:none}section
 </ol></div></section>
 <script>{
 const tooth='M32 9c-7-5-19-4-22 6-2 8 2 14 4 21 1 6 1 19 6 19 5 0 4-16 12-16s7 16 12 16c5 0 5-13 6-19 2-7 6-13 4-21C51 5 39 4 32 9z';
-document.getElementById('eq').innerHTML=[1,1,0,0,0].map(o=>`<div class="${o?'':'no'}"><svg viewBox="0 0 64 60" aria-hidden="true"><path d="${tooth}" fill="${o?'#cfe8e5':'none'}" stroke="${o?'#0a4a57':'#ff9a80'}" stroke-width="3" ${o?'':'stroke-dasharray="6 5"'}/></svg><b>Equipe</b>${o?'com dentista':'sem dentista'}</div>`).join('');
+document.getElementById('eq').innerHTML=[1,1,0,0,0].map(o=>`<div class="${o?'':'no'}"><svg viewBox="0 0 64 60" aria-hidden="true"><path d="${tooth}" fill="${o?'#cfe8e5':'none'}" stroke="${o?'#0a4a57':'#ff9a80'}" stroke-width="3" ${o?'':'stroke-dasharray="6 5"'}/></svg><b>Equipe</b>${o?'com Saúde Bucal':'sem Saúde Bucal própria'}</div>`).join('');
 document.getElementById('gab').innerHTML=[
 ['Dep. Professora Bebel','Assembleia Legislativa','Ofícios enviados em 18/11/2026'],
 ['Dep. Eduardo Suplicy','Assembleia Legislativa','Ofício 236/2026 e novo ofício em 30/11/2026'],
